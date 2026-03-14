@@ -31,7 +31,7 @@ Se você acabou de clonar este repositório, não se preocupe com o tamanho inic
 **1. Faça o Clone e entre na pasta:**
 ```bash
 git clone <URL_DO_FRONTEND_AQUI>
-cd Frontend-Projeto_Financeiro_DjangoREST
+cd frontend-projeto-financeiro-djangorest
 cd frontend
 ```
 
